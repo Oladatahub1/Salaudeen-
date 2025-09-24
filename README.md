@@ -11,4 +11,4 @@ With a background in pharmacy and data analytics, I have supported NGOs and busi
 - 🏥 Healthcare & Clinical Data Management – experience with program and patient datasets  
 - 🛒 Sales & Marketing Analytics – product performance, customer segmentation, trend analysis  
 🛠️ Tools & Technologies
-`Excel` • `Power BI` • `SQL` • `Google Sheets` • `Data Visualization` • `Data Cleaning`  
+Excel • Power BI • SQL • Google Sheets • Data Visualization . `Data Cleaning 
